@@ -1,0 +1,4 @@
+SYN_V1 REJECTED (missing or invalid field)
+SYN_V2 REJECTED (missing or invalid field)
+SUMMARY rows=2 pass=0 fail=0 rejected=2
+tb/tb_digital_controller.v:59: $finish called at 0 (1ps)

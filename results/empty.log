@@ -1,0 +1,3 @@
+SUMMARY rows=0 pass=0 fail=0 rejected=0
+NO DATA: nothing was tested
+tb/tb_digital_controller.v:59: $finish called at 0 (1ps)
