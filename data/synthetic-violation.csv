@@ -1,0 +1,3 @@
+case_id,reset,enable,input_a,input_b,expected_output
+SYN_V1,0,1,2,1,0
+SYN_V2,0,yes,1,1,1

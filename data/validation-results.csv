@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (16 practice rows),16 rows match expected_output,"16 pass, 0 fail, 0 rejected",PASS,results/normal.log
+T02,Missing or empty input,2 incomplete rows rejected; header-only file reports no data,2 rejected; NO DATA reported,PASS,results/missing.log; results/empty.log
+T03,Constraint violation (values other than 0 or 1),2 invalid rows rejected,2 rejected,PASS,results/violation.log
+T04,Undriven or unknown signal (extra),x propagates; reset=1 forces 0,x; x; 0,PASS,results/unknown.log
