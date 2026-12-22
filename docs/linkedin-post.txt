@@ -1,0 +1,11 @@
+Task 2 of my VLSI Design internship with @SWYNEX Technologies: Write Verilog.
+
+I built a small synthesizable controller: the output goes high only when enable and both inputs are 1 and reset is 0.
+
+Results: all 16 practice cases matched in Icarus Verilog, missing and invalid inputs were rejected by the testbench, and Yosys synthesis reported 0 problems.
+
+Limitation: it is combinational and verified in simulation only, not on hardware.
+
+Code: <your GitHub link>
+
+#SWYNEX #Internship #Verilog #VLSI
